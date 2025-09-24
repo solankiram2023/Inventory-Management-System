@@ -18,6 +18,4 @@ How to Use:
 3. Configure the database connection string in the `app.config` file.
 4. Build and run the application in your preferred C# development environment.
 
-Feel free to explore the codebase, contribute, and customize the system according to your business needs. If you encounter any issues or have suggestions for improvements, please open an issue or submit a pull request.
 
-Happy coding!
